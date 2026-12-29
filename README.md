@@ -1,6 +1,6 @@
 # Statistical Analysis Greenwashing Project 2026
 
-**Penulis:** Rayhan Nauvan P, Bariq
+**Penulis:** M. Hafidz Bariq & Rayhan Nauvan P.
 
 ## Ringkasan
 
